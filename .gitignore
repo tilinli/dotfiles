@@ -1,0 +1,5 @@
+# vim swap / undo / backup files
+*.un~
+*.swp
+*.swo
+*~
