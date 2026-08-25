@@ -87,6 +87,10 @@ autocmd FileType gitcommit setlocal textwidth=72 colorcolumn=51,73 spell
 " --- 純文件類型：行寬與自動換行 ---
 autocmd FileType markdown,text setlocal textwidth=80 colorcolumn=81 wrap linebreak spell
 
+" --- SQL (PostgreSQL) ---
+let g:sql_type_default = 'pgsql'
+autocmd FileType sql setlocal tabstop=2 shiftwidth=2 expandtab commentstring=--\ %s
+
 " ============================================================
 " 配色：CursorLine / CursorLineNr / LineNr
 " 明確清空 cterm/gui 樣式屬性，避免殘留底線導致 "_" 難辨識
