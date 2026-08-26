@@ -129,6 +129,13 @@ nnoremap <C-Right> :vertical resize +3<CR>
 nnoremap se <C-w>=:let t:zoomed=0<CR>
 nnoremap sm :call ToggleWindowZoom()<CR>
 
+" 跳轉後自動將游標所在行置中，方便閱讀上下文
+nnoremap n nzz
+nnoremap N Nzz
+nnoremap <C-d> <C-d>zz
+nnoremap <C-u> <C-u>zz
+nnoremap G Gzz
+
 function! ToggleWindowZoom()
     if exists('t:zoomed') && t:zoomed == 1
         execute "normal! \<C-w>="
